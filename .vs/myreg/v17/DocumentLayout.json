@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dhara\\source\\repos\\myreg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|c:\\users\\dhara\\source\\repos\\myreg\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\search.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:search.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\search.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:search.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\firstpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:firstpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\abouts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:abouts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\firstpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:firstpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|C:\\Users\\dhara\\source\\repos\\myreg\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0EA28AC-909F-4954-BE19-64566549F84D}|myreg.csproj|solutionrelative:home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "WebForm1.aspx",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\WebForm1.aspx",
+              "RelativeToolTip": "WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-23T12:36:32.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "Dashboard.aspx",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Dashboard.aspx",
+              "RelativeToolTip": "Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-21T05:38:50.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Dashboard.aspx.cs",
+              "RelativeToolTip": "Dashboard.aspx.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAmwFIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:39:11.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "WebForm1.aspx.cs",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\WebForm1.aspx.cs",
+              "RelativeToolTip": "WebForm1.aspx.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T05:16:14.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Login.aspx",
+              "RelativeDocumentMoniker": "Login.aspx",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Login.aspx",
+              "RelativeToolTip": "Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-21T05:33:42.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Login.aspx.cs",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Login.aspx.cs",
+              "RelativeToolTip": "Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:33:23.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Search.aspx",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Search.aspx",
+              "RelativeDocumentMoniker": "Search.aspx",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Search.aspx",
+              "RelativeToolTip": "Search.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-20T15:42:58.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Search.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Search.aspx.cs",
+              "RelativeDocumentMoniker": "Search.aspx.cs",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Search.aspx.cs",
+              "RelativeToolTip": "Search.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:43:51.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "firstpage.aspx",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\firstpage.aspx",
+              "RelativeDocumentMoniker": "firstpage.aspx",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\firstpage.aspx",
+              "RelativeToolTip": "firstpage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-22T12:47:16.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "abouts.aspx",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\abouts.aspx",
+              "RelativeDocumentMoniker": "abouts.aspx",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\abouts.aspx",
+              "RelativeToolTip": "abouts.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-25T04:34:37.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Home.aspx",
+              "RelativeDocumentMoniker": "Home.aspx",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Home.aspx",
+              "RelativeToolTip": "Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-20T15:44:10.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\site.css",
+              "RelativeDocumentMoniker": "site.css",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\site.css",
+              "RelativeToolTip": "site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-23T12:32:27.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "firstpage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\firstpage.aspx.cs",
+              "RelativeDocumentMoniker": "firstpage.aspx.cs",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\firstpage.aspx.cs",
+              "RelativeToolTip": "firstpage.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T12:10:34.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Home.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\dhara\\source\\repos\\myreg\\Home.aspx.cs",
+              "RelativeDocumentMoniker": "Home.aspx.cs",
+              "ToolTip": "C:\\Users\\dhara\\source\\repos\\myreg\\Home.aspx.cs",
+              "RelativeToolTip": "Home.aspx.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:22:37.119Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

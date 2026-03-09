@@ -1,0 +1,109 @@
+﻿/* ===== AUTH & SEARCH PAGES COMMON CSS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f4f6f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: white;
+    width: 320px;
+    padding: 40px 30px;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+    .card h2 {
+        margin-bottom: 20px;
+        text-align: center;
+        color: #333;
+    }
+
+/* ===== INPUTS ===== */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+.input-field,
+asp\:TextBox {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #007bff;
+}
+
+/* ===== BUTTONS ===== */
+.btn,
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #f39c12;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .btn:hover,
+    .btn:hover {
+        background: #0056b3;
+    }
+
+/* ===== ERROR MESSAGE ===== */
+.error {
+    color: #e74c3c;
+    font-size: 12px;
+}
+
+/* ===== SEARCH PAGE GRID ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+th {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f2f6ff;
+}
+
+/* ===== SEARCH INPUT ===== */
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+    .search-box input {
+        flex: 1;
+    }
